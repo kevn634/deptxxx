@@ -64,9 +64,7 @@ const Layout: React.FC<LayoutProps> = ({ children, userRole, onLogout, email, se
             }`}>
               {userRole}
             </span>
-            <button onClick={onLogout} className="p-2 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded-full transition-colors" title="Logout">
-              <LogOut className="w-5 h-5" />
-            </button>
+            {/* Logout button removed from here */}
           </div>
         </div>
       </nav>
@@ -130,6 +128,13 @@ const Layout: React.FC<LayoutProps> = ({ children, userRole, onLogout, email, se
             )}
           </div>
           <div className="p-4 border-t border-gray-100 bg-gray-50">
+             <button 
+                onClick={onLogout}
+                className="w-full flex items-center gap-3 px-4 py-3 rounded-lg text-gray-600 hover:bg-white hover:text-red-600 hover:shadow-sm border border-transparent hover:border-red-100 transition-all mb-4 font-medium group"
+             >
+                <LogOut className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
+                Sign Out
+             </button>
              <p className="text-[10px] text-gray-400 text-center uppercase tracking-widest">© 2025 Dr. N.G.P. IT</p>
           </div>
         </aside>
